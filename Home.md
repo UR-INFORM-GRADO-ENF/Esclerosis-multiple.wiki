@@ -1,1 +1,1 @@
-Welcome to the Esclerosis-multiple wiki!
+Hola! Somos Celia, Marta y Uxue y vamos a tratar el tema de la esclerosis múltiple.
