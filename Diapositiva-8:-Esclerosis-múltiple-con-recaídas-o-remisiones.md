@@ -1,0 +1,1 @@
+En esta forma de EM hay recaídas imprevisibles (exacerbaciones, ataques) durante las cuales aparecen nuevos síntomas o los síntomas existentes se agravan. Esto puede tener una duración variable (días o meses) y hay una remisión parcial e incluso una recuperación total. La enfermedad puede permanecer inactiva durante meses o años.
