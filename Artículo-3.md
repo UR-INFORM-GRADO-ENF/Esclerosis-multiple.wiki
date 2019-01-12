@@ -4,4 +4,4 @@ RESUMEN: Se realiza una revisión no sistemática de la bibliografía sobre los 
 
 Existen diferentes tipos de dolor en los pacientes con EM y se han propuesto varias clasificaciones. Entre ellos se encuentran las disestesias en las extremidades, el dolor regional complejo, el signo de L’hermitte, la neuralgia del trigémino, el dolor asociado a neuritis óptica, los espasmos tónicos dolorosos, la lumbalgia y la cefalea. Respecto a los tratamientos, se utilizan los mismos que para los pacientes que no sufren EM, ya que los estudios realizados en pacientes con esta enfermedad son muy escasos. 
 
-LINK: https://www.researchgate.net/profile/Celia_Oreja-Guevara/publication/41175476_Pain_in_multiple_sclerosis_Prevalence_mechanisms_types_and_treatment/links/02bfe5117cbbbaedf6000000.pdf 
+LINK: [Artículo 3](https://www.researchgate.net/profile/Celia_Oreja-Guevara/publication/41175476_Pain_in_multiple_sclerosis_Prevalence_mechanisms_types_and_treatment/links/02bfe5117cbbbaedf6000000.pdf)
