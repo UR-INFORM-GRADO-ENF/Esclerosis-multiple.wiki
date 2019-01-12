@@ -1,0 +1,1 @@
+Los fármacos inmunomoduladores o inmunosupresores permiten controlar la respuesta autoinmunitaria y la inflamación mediante la actuación sobre las células responsables del sistema inmunitario y del sistema nervioso central. De esta forma ayudan a disminuir la neurodegeneración asociada a la esclerosis múltiple.
