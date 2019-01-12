@@ -1,3 +1,8 @@
+
+![](https://github.com/UR-INFORM-GRADO-ENF/Esclerosis-multiple/blob/master/DIAPOSITIVA%204.PNG?raw=true)
+
+
+
 La enfermedad se suele empezar a manifestar en adultos jóvenes, que entonces se ven obligados a reenfocar sus proyectos vitales y expectativas laborales.
 
 Los síntomas de la Esclerosis Múltiple son variables dependiendo de la localización, la extensión, la gravedad y el número de las lesiones. Son diferentes para cada persona, por ello se la suele conocer como “la enfermedad de las mil caras”.
