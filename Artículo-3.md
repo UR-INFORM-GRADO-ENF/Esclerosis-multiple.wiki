@@ -1,0 +1,5 @@
+ARTÍCULO: **El dolor en la esclerosis múltiple: prevalencia, mecanismos, tipos y tratamiento**
+
+RESUMEN: Se realiza una revisión no sistemática de la bibliografía sobre los aspectos anteriormente expuestos en los pacientes con esclerosis múltiple. La prevalencia del dolor en esta enfermedad es superior a lo que se supuso inicialmente y existen series que lo sitúan hasta en un 86%. Afecta de modo importante a la calidad de vida, limitando tanto las actividades cotidianas como la vida laboral. Se asocia a edad avanzada, duración de la enfermedad, grado de discapacidad, fatiga y depresión.
+
+Existen diferentes tipos de dolor en los pacientes con EM y se han propuesto varias clasificaciones. Entre ellos se encuentran las disestesias en las extremidades, el dolor regional complejo, el signo de L’hermitte, la neuralgia del trigémino, el dolor asociado a neuritis óptica, los espasmos tónicos dolorosos, la lumbalgia y la cefalea. Respecto a los tratamientos, se utilizan los mismos que para los pacientes que no sufren EM, ya que los estudios realizados en pacientes con esta enfermedad son muy escasos. 
